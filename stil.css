@@ -153,7 +153,7 @@ article.Interesser {
     background-color: var(--lilla);
     color: whitesmoke;
     width: min(92%, 420px);
-    padding: clamp(16px, 3vw, 28px);
+    padding: clamp(16px, 3vw, 28px); /*Vis dette here*/
     margin: 24px auto; 
     border: 2px solid var(--rosa);
     border-radius: 12px;
